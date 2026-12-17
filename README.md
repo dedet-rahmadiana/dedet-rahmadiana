@@ -41,7 +41,7 @@ My goal is to combine real-world business experience with analytical skills to s
 
 ## Featured Projects
 
-### 1. Retail Inventory Analysis
+### 1. [Retail Inventory Analysis](https://github.com/dedet-rahmadiana/retail-inventory-analysis)
 
 Inventory optimization, return risk analysis, and financial simulation using the Looker eCommerce dataset.
 
